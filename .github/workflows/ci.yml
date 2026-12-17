@@ -26,3 +26,13 @@ jobs:
 
       - name: Build API
         run: npm run build
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: [build]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Build Docker image
+        run: docker build -t uplo-api:ci ./api
