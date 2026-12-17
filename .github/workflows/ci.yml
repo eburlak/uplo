@@ -36,3 +36,10 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t uplo-api:ci ./api
+
+  report:
+    runs-on: ubuntu-latest
+    needs: [build, docker]
+    if: always()
+    steps:
+      - run: echo 'Pipeline finished'
