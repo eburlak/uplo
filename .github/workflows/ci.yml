@@ -46,7 +46,7 @@ jobs:
     if: always()
     steps:
       - run: |
-          echo 'Branch: $GITHUB_REF_NAME'
+          echo "Branch: $GITHUB_REF_NAME"
           echo 'Commit: ${{ github.sha }}'
           echo 'Build: ${{ needs.build.result }}'
           echo 'Docker: ${{ needs.docker.result }}'
