@@ -23,7 +23,7 @@ const createNoteSchema = z
 
 type TNote = z.infer<typeof createNoteSchema> & { id: string };
 
-const notes: TNote[] = [];
+const notes: TNote[] = [42];
 
 app.use(express.json());
 
