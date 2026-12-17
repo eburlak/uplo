@@ -42,4 +42,8 @@ jobs:
     needs: [build, docker]
     if: always()
     steps:
-      - run: echo 'Pipeline finished'
+      - run: |
+          echo 'Branch: ${{ github.ref_name }}'
+          echo 'Commit: ${{ github.sha }}'
+          echo 'Build: ${{ needs.build.result }}'
+          echo 'Docker: ${{ needs.docker.result }}'
