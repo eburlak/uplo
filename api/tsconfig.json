@@ -2,7 +2,7 @@
   "compilerOptions": {
     "target": "ES2022",
     "module": "NodeNext",
-    "types": ["node"],
+    "types": ["node", "multer"],
     "strict": true,
     "rootDir": "./src",
     "outDir": "dist",
