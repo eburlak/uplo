@@ -5,7 +5,8 @@
   "scripts": {
     "build": "tsc",
     "prestart": "npm run build",
-    "start": "node dist/main.js"
+    "start": "node dist/main.js",
+    "postgres": "docker compose -d up & docker compose exec postgres psql -U uplo -d uplo"
   },
   "author": "",
   "license": "ISC",
